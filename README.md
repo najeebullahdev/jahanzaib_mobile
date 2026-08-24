@@ -153,9 +153,6 @@ jahanzaib_mobile/
 │
 ├── README.md                  # This file
 ├── PROJECT_REPORT.md          # Academic report
-├── DEMO_VIDEO_SCRIPT.md       # Video demo script
-├── SCREENSHOT_CHECKLIST.md    # Screenshot guide
-└── REQUIREMENTS_AUDIT.md      # Requirements verification
 ```
 
 ---
